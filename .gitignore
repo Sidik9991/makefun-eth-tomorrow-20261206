@@ -1,0 +1,6 @@
+.tmp/
+kit/
+kit.tar.gz
+wallet.json
+makefun-keypair.json
+*.keypair.json
