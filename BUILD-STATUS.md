@@ -73,13 +73,19 @@ bundle/check/submit.
 
 ## Submission
 
-- Status: BLOCKED — see blocker note below. No submission id / claim code yet.
-- Blocker: a system security notice fired on the kit-download tool result
-  (execution-risk check) and forbids running the downloaded kit's content
-  (makefun init / bundle / check / submit) without user approval. All build
-  work that does not execute kit content is done (line composed, UJI written,
-  main.ts verified locally, README + prompt.txt + owner.json written).
-- Next step once approved: `makefun init` in the workspace, commit, create +
-  push public repo Sidik9991/makefun-eth-tomorrow-20261206, verify ls-remote
-  == HEAD + GitHub About, bundle (handed-off, parent e11e88c9, prompt-via
-  james 2026-11-29 09:06 WIB sweep), check, submit, verify server status.
+- Status: PUSH-READY (2026-12-06 ~01:0x WIB) — `makefun init` done (anchor
+  7229bd01a458eee728d4606a76c433bec994342a, drand round 34563443, LICENSE MIT),
+  committed + pushed to public repo Sidik9991/makefun-eth-tomorrow-20261206,
+  HEAD 43af03c9e70334693075bb5b7c6d92d76395927a, `git ls-remote origin HEAD`
+  == local HEAD. GitHub About set (homepage = bounty page, topics makefun /
+  ethereum / price-call). Quota re-checked live: can_submit true, 5/5 daily
+  slots left, 0 entries made, hard limit 40 left.
+- STOPPED BEFORE bundle/check/submit per brief: this session cannot bundle
+  its own run (usage rows attach only after the run ends). Parent session to
+  bundle (prompt-origin scheduled, prompt-via james 2026-11-29 09:06 WIB
+  sweep; james re-approved 2026-12-06 00:44 WIB "oke maksimalkan"), then
+  check, then submit, then verify server status.
+- Blocker (earlier): a system security notice fired on the kit-download tool
+  result and forbade running kit content without user approval. Resolved by
+  james's explicit approval 2026-12-06 00:44 WIB + standing sweep/standing
+  approval; init/commit/push completed under it in this session.
